@@ -1,0 +1,126 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.container {
+    max-width: 1110px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+ /* header */
+
+.header {
+    position: relative;
+    /* Определяем модель flex-box для блока .header */
+    display: flex;
+    flex-direction: column; /* выстраиваю элементы в колонку, основная ось - Y */
+    justify-content: center; /* выравнивание по основной оси */
+    align-items: center; /* выравнивание по поперечной оси */
+ 
+
+    width: 100%;
+    height: 100vh;
+
+    background-color: cornflowerblue;
+    background-image: url("./../Img/Header/header-bg-2.jpg");
+    background-size: cover;
+    background-position: center;
+
+    
+}
+
+.header-title {
+    margin: 0;
+    margin-bottom: 25px;
+    font-weight: 700;
+    font-size: 56px;
+    line-height: 130%; /* 1.3 * 56 = 72.8 */
+    text-align: center;
+    color: #166aff;
+}
+
+.header-subtitle   
+{
+    margin: 0;
+    font-weight: bold;
+    font-size: 16px;
+    line-height: 150%; 
+    letter-spacing: 0.2em;
+    text-align: center;
+    text-transform: uppercase;
+    color: #166aff;
+}
+
+.header-arrow {
+    width: 48px;
+    height: 48px;
+    background-color: #166aff;
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translate(-50%, 0);
+}
+
+/* portfolio */
+
+.portfolio {
+    /* background-color: #e5eefd; */
+    padding-top: 80px;
+    padding-bottom: 115px;
+}
+
+.portfolio-header {
+    margin: 0;
+    margin-bottom: 70px ;
+    font-weight: 700px;
+    font-size: 46px;
+    line-height: 130%; 
+    text-align: center;
+    color: #166aff;
+}
+
+.portfolio-cards-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.card {
+    margin-bottom: 30px;
+    padding: 20px;
+    max-width: 540px;
+    background-color: white;
+    box-shadow: 0px 10px 40px rgb(126 155 189 / 0.35);
+}
+
+.card:last-child, .card:nth-child(3) {
+    /* background-color: deeppink; */
+    margin-bottom: 0;
+}
+
+
+
+.card-img {
+    margin-bottom: 20px;
+}
+
+.card-title {
+    margin: 0;
+    margin-bottom: 13px;
+    font-weight: 600px;
+    font-size: 24px;
+    line-height: 130%; 
+    color: #166aff;
+}
+
+.card p {
+    font-size: 16px;
+    line-height: 130%;   
+    color: #166aff;
+}
